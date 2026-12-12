@@ -1,223 +1,59 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Deepak Bakery</title>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
-<style>
-body{background:#fdf6ec;color:#3b2a20}
-.navbar{background:#7a4b2a}
-.navbar a{color:white !important}
-.carousel-item img{height:480px;object-fit:cover}
-.carousel-caption{background:rgba(0,0,0,.45);border-radius:6px}
-.sec{padding:50px 0}
-.title{color:#7a4b2a;text-align:center;margin-bottom:30px}
-.card img{height:190px;object-fit:cover}
-.price{color:#c0392b;font-weight:bold}
-.gal img{height:200px;object-fit:cover;width:100%;margin-bottom:15px;border-radius:4px}
-.offer{background:#7a4b2a;color:white;padding:30px 0;text-align:center}
-footer{background:#4a2c17;color:white;padding:25px 0}
-footer a{color:#f5c27a}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Golden Crust Bakery</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<!-- NAVBAR -->
-<nav class="navbar navbar-expand-md sticky-top">
- <div class="container">
-  <a class="navbar-brand fw-bold" href="#home">Deepak Bakery</a>
-  <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
-   <span class="navbar-toggler-icon"></span>
-  </button>
-  <div class="collapse navbar-collapse" id="nav">
-   <ul class="navbar-nav ms-auto">
-    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-    <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
-    <li class="nav-item"><a class="nav-link" href="#video">Video</a></li>
-    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
-    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-   </ul>
-  </div>
- </div>
-</nav>
-
-<!-- SLIDER -->
-<div id="home" class="carousel slide" data-bs-ride="carousel">
- <div class="carousel-inner">
-  <div class="carousel-item active">
-   <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1400" class="d-block w-100" alt="Bread">
-   <div class="carousel-caption"><h2>Fresh Bread Every Morning</h2><p>Baked at 6 AM daily</p></div>
-  </div>
-  <div class="carousel-item">
-   <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=1400" class="d-block w-100" alt="Cake">
-   <div class="carousel-caption"><h2>Cakes For Every Occasion</h2><p>Birthday, wedding and more</p></div>
-  </div>
-  <div class="carousel-item">
-   <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=1400" class="d-block w-100" alt="Croissant">
-   <div class="carousel-caption"><h2>Buttery Pastries</h2><p>Soft inside, crispy outside</p></div>
-  </div>
- </div>
- <button class="carousel-control-prev" type="button" data-bs-target="#home" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
- <button class="carousel-control-next" type="button" data-bs-target="#home" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
-</div>
-
-<!-- OFFER -->
-<div class="offer">
- <h4>Today's Offer: 10% off on all cakes above Rs. 500</h4>
-</div>
-
-<!-- ABOUT -->
-<div class="container sec" id="about">
- <h2 class="title">About Us</h2>
- <div class="row align-items-center">
-  <div class="col-md-6">
-   <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=800" class="img-fluid rounded" alt="Kitchen">
-  </div>
-  <div class="col-md-6 mt-3 mt-md-0">
-   <p>Deepak Bakery is a family run shop started in 2010. We make cakes, pastries, cookies and bread every day in our own kitchen using fresh butter, milk and good quality flour.</p>
-   <p>We also take orders for birthday, anniversary and wedding cakes.</p>
-   <ul>
-    <li>Open: 8 AM to 9 PM (all days)</li>
-    <li>Home delivery within 10 km</li>
-    <li>100% fresh, no preservatives</li>
-   </ul>
-  </div>
- </div>
-</div>
-
-<!-- MENU (static data: yahan naye card copy karke add kar sakte ho) -->
-<div class="container sec" id="menu">
- <h2 class="title">Our Menu</h2>
- <div class="row">
-
-  <div class="col-lg-3 col-sm-6 mb-4">
-   <div class="card h-100">
-    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600" class="card-img-top" alt="">
-    <div class="card-body">
-     <h5>Chocolate Cake</h5>
-     <p>Rich chocolate sponge with cream.</p>
-     <p class="price">Rs. 450 / 500 g</p>
+<div class="site" id="site">
+  <nav>
+    <b>🥖 Golden Crust</b>
+    <a href="#menu">Menu</a><a href="#custom">Custom Cake</a><a href="#order">Order</a>
+    <button id="theme">🌓</button>
+    <button id="openCart">🛒 <span id="count">0</span></button>
+  </nav>
+  <header class="hero">
+    <span class="float" style="left:8%;top:20%">🥐</span>
+    <span class="float" style="right:10%;top:55%;animation-delay:-2s">🧁</span>
+    <h1>Baked fresh every morning</h1>
+    <p>Cakes, breads and cookies made with real butter.</p>
+    <a href="#menu"><button>See the menu</button></a>
+  </header>
+  <section id="menu">
+    <h2>Our Menu</h2>
+    <div class="tools" id="filters"></div>
+    <div class="tools"><input id="search" placeholder="Search items"></div>
+    <div class="grid" id="products"></div>
+  </section>
+  <section id="custom">
+    <h2>Design Your Cake</h2>
+    <div class="box">
+      <select id="flavour"></select>
+      <label>Weight: <b id="kgText">1</b> kg <input type="range" id="kg" min="0.5" max="5" step="0.5" value="1"></label>
+      <div class="price" id="cakePrice"></div>
+      <button id="addCake">Add to cart</button>
     </div>
-   </div>
-  </div>
-
-  <div class="col-lg-3 col-sm-6 mb-4">
-   <div class="card h-100">
-    <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600" class="card-img-top" alt="">
-    <div class="card-body">
-     <h5>Butter Croissant</h5>
-     <p>Fresh and flaky, made with real butter.</p>
-     <p class="price">Rs. 80 each</p>
-    </div>
-   </div>
-  </div>
-
-  <div class="col-lg-3 col-sm-6 mb-4">
-   <div class="card h-100">
-    <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600" class="card-img-top" alt="">
-    <div class="card-body">
-     <h5>Choco Chip Cookies</h5>
-     <p>Crunchy cookies with chocolate chips.</p>
-     <p class="price">Rs. 150 / box</p>
-    </div>
-   </div>
-  </div>
-
-  <div class="col-lg-3 col-sm-6 mb-4">
-   <div class="card h-100">
-    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600" class="card-img-top" alt="">
-    <div class="card-body">
-     <h5>Fresh Bread</h5>
-     <p>Soft bread baked every morning.</p>
-     <p class="price">Rs. 50 / loaf</p>
-    </div>
-   </div>
-  </div>
-
-  <div class="col-lg-3 col-sm-6 mb-4">
-   <div class="card h-100">
-    <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=600" class="card-img-top" alt="">
-    <div class="card-body">
-     <h5>Cupcakes</h5>
-     <p>Small cakes with colourful icing.</p>
-     <p class="price">Rs. 60 each</p>
-    </div>
-   </div>
-  </div>
-
-  <div class="col-lg-3 col-sm-6 mb-4">
-   <div class="card h-100">
-    <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=600" class="card-img-top" alt="">
-    <div class="card-body">
-     <h5>Pastry</h5>
-     <p>Pineapple, black forest and butterscotch.</p>
-     <p class="price">Rs. 70 each</p>
-    </div>
-   </div>
-  </div>
-
- </div>
+  </section>
+  <section id="order">
+    <h2>Place Your Order</h2>
+    <form class="box" id="form">
+      <input id="name" placeholder="Your name" required>
+      <input type="tel" placeholder="10-digit phone" pattern="[0-9]{10}" required>
+      <textarea placeholder="Delivery address" required></textarea>
+      <button>Confirm order</button>
+    </form>
+  </section>
+  <footer>Open daily, 8 am to 9 pm</footer>
+  <aside class="cart" id="cart">
+    <h2>Your Cart</h2>
+    <div id="items"></div>
+    <h3>Total: ₹<span id="total">0</span></h3>
+    <button id="closeCart">Close</button>
+  </aside>
+  <div class="toast" id="toast"></div>
 </div>
-
-<!-- VIDEO -->
-<div class="container sec" id="video">
- <h2 class="title">Watch How We Bake</h2>
- <div class="row justify-content-center">
-  <div class="col-md-9">
-   <!-- OPTION 1: YouTube. VIDEO_ID ki jagah apni video ki ID likho -->
-   <div class="ratio ratio-16x9">
-    <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Bakery video" allowfullscreen></iframe>
-   </div>
-
-   <!-- OPTION 2: Apni video file. Upar wala iframe hatao aur ye use karo
-   <video class="w-100" controls poster="cake.jpg">
-     <source src="bakery.mp4" type="video/mp4">
-   </video>
-   -->
-  </div>
- </div>
-</div>
-
-<!-- GALLERY -->
-<div class="container sec" id="gallery">
- <h2 class="title">Gallery</h2>
- <div class="row gal">
-  <div class="col-md-3 col-6"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600" alt=""></div>
-  <div class="col-md-3 col-6"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600" alt=""></div>
-  <div class="col-md-3 col-6"><img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600" alt=""></div>
-  <div class="col-md-3 col-6"><img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=600" alt=""></div>
- </div>
-</div>
-
-<!-- CONTACT + MAP -->
-<div class="container sec" id="contact">
- <h2 class="title">Contact and Location</h2>
- <div class="row">
-  <div class="col-md-4 mb-3">
-   <p><b>Address:</b><br>Main Market,Patna, Bihar</p>
-   <p><b>Phone:</b><br>9142964916</p>
-   <p><b>Email:</b><br>deepakrajraj008@gmail.com</p>
-   <p><b>Timing:</b><br>8 AM - 9 PM</p>
-   <a href="9142964916" class="btn btn-dark">Call Now</a>
-   <a href="https://wa.me/919876543210" target="_blank" class="btn btn-success">WhatsApp</a>
-  </div>
-  <div class="col-md-8">
-   <!-- Google Maps: Share -> Embed a map -> src ka link yahan paste karo -->
-   <iframe src="https://www.google.com/maps?q=Hajipur+Bihar&output=embed" width="100%" height="320" style="border:0" loading="lazy"></iframe>
-  </div>
- </div>
-</div>
-
-<!-- FOOTER -->
-<footer>
- <div class="container text-center">
-  <p class="mb-1">Deepak  Bakery | Fresh every day</p>
-  <p class="mb-0">Copyright 2026 | Made by Deepak Kumar</p>
- </div>
-</footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
